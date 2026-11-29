@@ -7,7 +7,8 @@
   <a href="#quick-start">Quick start</a> ·
   <a href="#how-it-works">How it works</a> ·
   <a href="#benchmark">Benchmark</a> ·
-  <a href="#decision-models">Decision models</a>
+  <a href="#decision-models">Decision models</a> ·
+  <a href="#citation">Citation</a>
 </p>
 
 **D-means** groups texts by the topics or intents they share. Any clustering backbone, K-means by default, draws the groups; a decision model reads the texts that sit between them and decides where each one belongs.
@@ -346,6 +347,21 @@ Held-out MSE, seed 1. Wall times come from a shared, heavily loaded 18-core M5 M
 - **O-means** ([faiss contrib](https://github.com/owlgebra-ai/faiss/tree/main/contrib/o_means)): E-means with a two-level assignment. Centroids are grouped into cells and each row scans only its `nprobe` nearest cells. The idea is the IVF assignment of E-means Section 3.4, so credit for it belongs to the E-means paper. O-means reports reaching E-means' error 4.49x faster (geometric mean, one RTX 5090).
 
 Both are faster solvers for the same objective. D-means changes what gets decided.
+
+## Citation
+
+If D-means helps your work, please cite this repository:
+
+```bibtex
+@software{yu2026dmeans,
+  author  = {Yu, Minhyeong},
+  title   = {D-means: K-means clustering steered by a decision model},
+  year    = {2026},
+  version = {0.1.0},
+  license = {MIT},
+  url     = {https://github.com/gogoymh/d-means}
+}
+```
 
 ## License
 

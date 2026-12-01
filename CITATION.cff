@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If D-means helps your work, please cite this repository."
 type: software
-title: "D-means: K-means clustering steered by a decision model"
+title: "D-means: Decision Model for clustering"
 authors:
   - family-names: "Yu"
     given-names: "Minhyeong"

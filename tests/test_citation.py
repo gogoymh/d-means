@@ -69,3 +69,14 @@ def test_sources_agree():
 def test_nav_links_to_citation():
     nav = re.search(r'<p align="center">(.*?)</p>', _readme(), re.S)
     assert nav and 'href="#citation"' in nav[1]
+
+
+TITLE = "D-means: Decision Model for clustering"
+
+
+def test_bibtex_title():
+    assert _field("title") == TITLE
+
+
+def test_cff_title():
+    assert _cff_value("title") == TITLE

@@ -355,7 +355,7 @@ If D-means helps your work, please cite this repository:
 ```bibtex
 @software{yu2026dmeans,
   author  = {Yu, Minhyeong},
-  title   = {D-means: K-means clustering steered by a decision model},
+  title   = {D-means: Decision Model for clustering},
   year    = {2026},
   version = {0.1.0},
   license = {MIT},

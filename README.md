@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="assets/d-means-hero.jpg" alt="D-means: Decision model for clustering. A sculpted D with three clusters of spheres." width="960">
+  <img src="assets/d-means-hero.jpg" alt="D-means: Decision Model for clustering. A sculpted D with three clusters of spheres." width="960">
 </h1>
 
 <p align="center">
@@ -237,7 +237,7 @@ Datasets: [TREC](https://huggingface.co/datasets/SetFit/TREC-QC) questions by an
 | Variant | TREC | StackExchange | AG News | BBC News | 20 Newsgroups | Banking77 | decisions / point |
 |:--|--:|--:|--:|--:|--:|--:|--:|
 | best baseline | 59.3 | 37.6 | 83.8 | 95.5 | 59.2 | 62.8 | 0 |
-| k-means start only (no decisions) | 56.1 | 37.6 | 83.8 | 95.5 | 59.2 | 62.8 | 0 |
+| K-means start only (no decisions) | 56.1 | 37.6 | 83.8 | 95.5 | 59.2 | 62.8 | 0 |
 | **D-means (default)** | 62.0 | 42.0 | 88.1 | 95.6 | 62.4 | 67.9 | 0.30 |
 | point budget 15% | 59.0 | 40.1 | 87.2 | 96.1 | 61.2 | 66.0 | 0.15 |
 | decision only (no geometric prior) | 62.1 | 42.1 | 88.4 | 95.4 | 62.1 | 67.9 | 0.30 |

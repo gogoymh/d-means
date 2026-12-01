@@ -1,4 +1,4 @@
-"""d-means: k-means steered by a typed decision model.
+"""D-means: Decision Model for clustering.
 
 Geometry is good at "how far", bad at "what kind". k-means, e-means and o-means all cut the
 embedding space by distance alone, so they guess on the points that sit between two groups.

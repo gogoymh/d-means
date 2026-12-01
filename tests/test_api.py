@@ -43,4 +43,4 @@ def test_docs_import_no_model_from_top_level():
     assert imported and not imported & set(MODEL_NAMES), imported
     assert not re.search(r"\bimport\s+(?:jev|clef)\b", readme, re.I)
     desc = tomllib.loads((ROOT / "pyproject.toml").read_text())["project"]["description"]
-    assert desc.startswith("d-means: k-means clustering steered by any typed decision model"), desc
+    assert desc.startswith("D-means: Decision Model for clustering"), desc

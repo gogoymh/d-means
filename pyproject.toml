@@ -1,7 +1,7 @@
 [project]
 name = "d-means"
 version = "0.1.0"
-description = "d-means: k-means clustering steered by any typed decision model: Jev, Clef, a chat LLM, or your own function."
+description = "D-means: Decision Model for clustering. Any backbone, K-means by default, draws the groups; a typed decision model (Jev, Clef, a chat LLM, or your own function) decides the points between them."
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10"

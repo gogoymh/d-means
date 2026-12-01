@@ -194,7 +194,7 @@ def ablation_table(res: dict) -> str:
         means = [res["datasets"][d]["mean"][m] for d in ds]
         dpp = [v.get("decisions_per_point", 0.0) for v in means]
         span = "0" if not any(dpp) else f"{min(dpp):.2f}" if f"{min(dpp):.2f}" == f"{max(dpp):.2f}" else f"{min(dpp):.2f} to {max(dpp):.2f}"
-        rows.append(f"| {'**D-means (default)**' if m == 'd-means' else m} | " + " | ".join(_pct(v["acc"]) for v in means) + f" | {span} |")
+        rows.append(f"| {'**D-means (default)**' if m == 'd-means' else m.replace('k-means', 'K-means')} | " + " | ".join(_pct(v["acc"]) for v in means) + f" | {span} |")
     return "\n".join(rows) + "\n\nACC (%), mean of the same seeds."
 
 

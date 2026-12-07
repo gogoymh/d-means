@@ -366,3 +366,7 @@ If D-means helps your work, please cite this repository:
 ## License
 
 MIT.
+
+---
+
+Made by [Goyo Drive](https://goyodrive.com/).

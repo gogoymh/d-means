@@ -370,3 +370,9 @@ MIT.
 ---
 
 Made by [Goyo Drive](https://goyodrive.com/).
+
+<!-- yuniverse:start -->
+<p align="center">
+  <a href="https://github.com/gogoymh/yuniverse"><img src="https://raw.githubusercontent.com/gogoymh/yuniverse/main/assets/yuniverse-banner.svg" alt="Part of Yuniverse" width="100%"></a>
+</p>
+<!-- yuniverse:end -->
